@@ -23,3 +23,9 @@ dependencies = [
     "trulens-providers-openai>=1.4.9",
     "wrapt>=2.2.2",
 ]
+
+[project.optional-dependencies]
+multia-agent-autogen = [
+    "autogen-agentchat>=0.7,<0.8",
+    "autogen-ext[openai]>=0.7,<0.8",
+]
